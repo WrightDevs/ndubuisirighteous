@@ -133,7 +133,7 @@ header {
 .hero-content h2 {
     font-size: 2rem;
     margin-bottom: 2rem;
-    color: var(--secondary-color);
+    color: #000080A8;
 }
 
 .cta-button {
