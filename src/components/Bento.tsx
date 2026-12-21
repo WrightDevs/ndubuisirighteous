@@ -119,14 +119,14 @@ export function Bento() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <h3 className="m-0 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
-                  Featured — Echoplex
+                  Featured — Sabi
                 </h3>
                 <p className="m-0 max-w-[38ch] text-[14.5px] text-page/75">
-                  A decentralized platform for creators, gamers, and traders. Tap the cards to fan out the build.
+                  AI-powered, voice-first bookkeeping for Nigerian traders — speak a sale, watch it become a ledger entry. Tap the cards to fan out the flow.
                 </p>
               </div>
               <span className="rounded-full bg-accent px-3 py-1.5 text-[11.5px] font-semibold whitespace-nowrap text-white">
-                Blockchain
+                AI · Voice
               </span>
             </div>
             <CaseFan />

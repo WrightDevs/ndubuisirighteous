@@ -49,22 +49,22 @@ export const heroStats = [
 /** Hero postcard stack — featured work as "project polaroids" */
 export const postcards = [
   {
-    title: "Echoplex",
-    tag: "Blockchain",
+    title: "Sabi — voice bookkeeping",
+    tag: "AI · Gemini",
     art: "rings" as const,
     rotate: -7,
     depth: 14,
   },
   {
-    title: "SpendScope",
-    tag: "Chart.js",
+    title: "BLAC — streetwear & agency",
+    tag: "E-commerce",
     art: "waves" as const,
     rotate: 4,
     depth: 26,
   },
   {
-    title: "Affiliate Pro",
-    tag: "Landing page",
+    title: "Kingdom Steward",
+    tag: "PWA · Supabase",
     art: "grid" as const,
     rotate: -2,
     depth: 40,
@@ -96,15 +96,15 @@ export const clients: { name: string; glyph: string }[][] = [
 export const capabilities = {
   frontend: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Bootstrap", "Firebase"],
   backend: ["Node.js", "Python", "MongoDB", "Supabase"],
-  tools: ["Git", "Figma", "Responsive Design", "Performance", "Render"],
+  tools: ["Git", "Figma", "Responsive Design", "Performance", "Render", "React Native / Expo", "AI Integration (Gemini)"],
   bots: ["Telegram Bot Creation", "Discord Bot Creation"],
 };
 
 /** Bento featured case-study fan cards */
 export const caseSheets = [
-  { title: "Design", note: "Figma · mobile-first" },
-  { title: "Build", note: "React · Chart.js" },
-  { title: "Ship", note: "Live & responsive" },
+  { title: "Voice in", note: "Gemini · speech-to-text" },
+  { title: "Ledger out", note: "Zod · PostgreSQL" },
+  { title: "Shipped", note: "Vercel · Expo EAS" },
 ];
 
 export const metrics = [
@@ -123,61 +123,62 @@ export type Project = {
   title: string;
   desc: string;
   tags: string[];
-  demo: string;
-  repo: string;
+  demo?: string;
+  repo?: string;
   featured?: boolean;
 };
 
 export const projects: Project[] = [
   {
-    title: "Echoplex",
-    desc: "A decentralized platform for creators, gamers, and traders, built on blockchain with NFT and governance features.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "Sabi",
+    desc: "AI-powered, voice-first bookkeeping for Nigerian traders and small businesses. Sales, expenses, purchases, and customer debts are recorded by voice or text — natural language becomes structured transactions, with revenue, debt, and profit monitored in real time.",
+    tags: ["React", "TypeScript", "Next.js", "Gemini AI", "Supabase", "React Native", "Expo", "PWA"],
+    demo: "https://sabi-livid.vercel.app",
     featured: true,
   },
   {
-    title: "SpendScope",
-    desc: "A fully responsive expense tracker with daily, monthly, and yearly tracking, categorized expenses, and interactive charts built with Chart.js.",
-    tags: ["HTML", "CSS", "JavaScript", "Chart.js"],
-    demo: "#",
-    repo: "#",
+    title: "SwiftSend AI",
+    desc: "A Solana remittance agent built for Hack4FUTO — natural-language instructions become on-chain transfers via Jupiter swaps.",
+    tags: ["Solana", "Jupiter", "AI Agent"],
+    demo: "https://swiftsend-ai-pitch.vercel.app",
   },
   {
-    title: "Affiliate Pro",
-    desc: "A responsive landing page built to promote an online course, with a video preview, clear CTA buttons, and trust badges.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "Kingdom Steward",
+    desc: "A giving and pledge-tracking PWA with role hierarchy, Paystack subaccounts and Espees API splits, an SQL schema secured by Supabase RLS, and an NDPA-aligned privacy policy.",
+    tags: ["PWA", "Supabase", "Paystack", "Vanilla JS"],
+    demo: "https://kistew.vercel.app",
   },
   {
-    title: "Idlebishop",
-    desc: "A service offering premium retail spaces for businesses, with polished presentation and smooth browsing.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "BLAC",
+    desc: "A streetwear store and models agency with a Supabase-backed catalog, Flutterwave checkout, Resend transactional emails, an admin CMS, and SEO & security audits.",
+    tags: ["E-commerce", "Supabase", "Flutterwave", "CMS"],
+    demo: "https://blacagency.org",
   },
   {
-    title: "Inferno",
-    desc: "A community-driven Solana memecoin project with a bold, energetic theme and community-first layout.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "LodgeLink",
+    desc: "A student housing platform connecting students with verified room providers.",
+    tags: [],
+    demo: "https://lodgelink.store",
   },
   {
-    title: "Knowledge Base",
-    desc: "A cryptocurrency education site with guides, news, and learning resources, organized for easy reading.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "Crack My Password",
+    desc: "A password entropy and encryption teaching tool demonstrating AES-256-GCM with realistic crack-time estimation.",
+    tags: ["Next.js", "AES-256-GCM", "Security"],
   },
   {
-    title: "Personal Portfolio Website",
-    desc: "A graphic design portfolio showcasing creative work and branding solutions.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    demo: "#",
-    repo: "#",
+    title: "Shibuya Street",
+    desc: "An anime streetwear store built on a Supabase and Paystack commerce pipeline.",
+    tags: ["Supabase", "Paystack"],
+  },
+  {
+    title: "Queststreams",
+    desc: "Website and domain infrastructure engineered on Cloudflare for speed and resilience.",
+    tags: ["Cloudflare", "Infrastructure"],
+  },
+  {
+    title: "Browser Streaming System",
+    desc: "An embedded browser experience exploring Scramjet and Wisp for remote-streamed browsing.",
+    tags: ["Scramjet", "Wisp", "Streaming"],
   },
 ];
 

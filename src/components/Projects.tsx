@@ -35,29 +35,41 @@ export function Projects() {
                 )}
               </div>
               <p className="m-0 mt-2.5 flex-1 text-[14px] leading-[1.6] text-muted">{p.desc}</p>
-              <ul className="m-0 mt-5 flex flex-wrap gap-1.5 p-0 list-none">
-                {p.tags.map((t) => (
-                  <li
-                    key={t}
-                    className="rounded-full bg-[#f0ede7] px-2.5 py-1 text-[11px] font-semibold text-muted"
-                  >
-                    {t}
-                  </li>
-                ))}
-              </ul>
+              {p.tags.length > 0 && (
+                <ul className="m-0 mt-5 flex flex-wrap gap-1.5 p-0 list-none">
+                  {p.tags.map((t) => (
+                    <li
+                      key={t}
+                      className="rounded-full bg-[#f0ede7] px-2.5 py-1 text-[11px] font-semibold text-muted"
+                    >
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              )}
               <div className="mt-5 flex items-center gap-4 border-t border-line pt-4 text-[13.5px] font-semibold">
-                <a
-                  href={p.demo}
-                  className="text-ink no-underline transition-colors hover:text-accent"
-                >
-                  Live Demo <span aria-hidden="true">↗</span>
-                </a>
-                <a
-                  href={p.repo}
-                  className="text-muted no-underline transition-colors hover:text-accent"
-                >
-                  GitHub <span aria-hidden="true">↗</span>
-                </a>
+                {p.demo ? (
+                  <a
+                    href={p.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-ink no-underline transition-colors hover:text-accent"
+                  >
+                    Live demo <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <span className="text-[12.5px] font-medium text-faint">
+                    Available on request
+                  </span>
+                )}
+                {p.repo && (
+                  <a
+                    href={p.repo}
+                    className="text-muted no-underline transition-colors hover:text-accent"
+                  >
+                    GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                )}
               </div>
             </article>
           ))}

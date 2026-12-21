@@ -17,12 +17,15 @@ Hi, I'm **Ndubuisi Righteous** 👋 — a frontend developer from **Owerri, Nige
 
 ## 🚀 Featured Projects
 
-- **Echoplex** — a decentralized platform for creators, gamers, and traders, built on blockchain with NFT and governance features.
-- **SpendScope** — a fully responsive expense tracker with categorized expenses and interactive Chart.js visualizations.
-- **Affiliate Pro** — a responsive landing page for an online course with video preview and trust badges.
-- **Idlebishop** — a service offering premium retail spaces for businesses.
-- **Inferno** — a community-driven Solana memecoin project with a bold theme.
-- **Knowledge Base** — a cryptocurrency education site with guides and learning resources.
+- **[Sabi](https://sabi-livid.vercel.app)** — AI-powered, voice-first bookkeeping for Nigerian traders and small businesses. Voice or text in → structured transactions out. React, TypeScript, Next.js, Gemini AI, Supabase, React Native/Expo.
+- **[SwiftSend AI](https://swiftsend-ai-pitch.vercel.app)** — a Solana remittance agent (Hack4FUTO): natural language → on-chain transfers via Jupiter swaps.
+- **[Kingdom Steward](https://kistew.vercel.app)** — giving & pledge-tracking PWA with role hierarchy, Paystack subaccounts, Espees API splits, Supabase RLS, and NDPA-aligned privacy.
+- **[BLAC](https://blacagency.org)** — streetwear store & models agency: Supabase catalog, Flutterwave checkout, Resend emails, admin CMS, SEO & security audits.
+- **[LodgeLink](https://lodgelink.store)** — student housing platform connecting students with verified room providers.
+- **Crack My Password** — password entropy & encryption teaching tool (Next.js, AES-256-GCM, crack-time estimation).
+- **Shibuya Street** — anime streetwear store on a Supabase + Paystack pipeline.
+- **Queststreams** — website & domain infrastructure engineered on Cloudflare.
+- **Browser Streaming System** — embedded browser experiences exploring Scramjet & Wisp.
 
 ## 📬 Get In Touch
 
