@@ -1,5 +1,6 @@
 import { PillButton } from "@/components/PillButton";
 import { ContactForm } from "@/components/ContactForm";
+import { SocialIcons } from "@/components/SocialIcons";
 import { profile, contact } from "@/lib/content";
 
 export function Contact() {
@@ -55,19 +56,12 @@ export function Contact() {
             Browse projects first
           </PillButton>
         </div>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-[14px] font-medium">
-          {profile.socials.map((s) => (
-            <a
-              key={s.label}
-              href={s.href}
-              {...(s.href.startsWith("http")
-                ? { target: "_blank", rel: "noopener noreferrer" }
-                : {})}
-              className="text-muted no-underline transition-colors hover:text-accent"
-            >
-              {s.label}
-            </a>
-          ))}
+
+        <div className="mt-12">
+          <p className="m-0 mb-5 text-center text-[12px] font-semibold tracking-[0.1em] text-faint uppercase">
+            Find me around the web
+          </p>
+          <SocialIcons />
         </div>
       </div>
     </section>

@@ -20,16 +20,29 @@ export const profile = {
   email: "itzwright1@gmail.com",
   phone: "+234 708 946 4098",
   availability: "Open to freelance & full-time roles",
+  /**
+   * Social profiles — drop the real URLs in `href` when you have them.
+   * `tone` picks the icon's color from the site palette:
+   * "ink" | "accent" | "pine" | "sun".
+   * Entries whose href is still "#" are skipped by the SEO sameAs list
+   * until you fill them in.
+   */
   socials: [
-    { label: "GitHub", href: "https://github.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "Email", href: "mailto:itzwright1@gmail.com" },
+    { id: "github", label: "GitHub", href: "https://github.com/WrightDevs", tone: "ink" },
+    { id: "linkedin", label: "LinkedIn", href: "#", tone: "pine" },
+    { id: "x", label: "X (Twitter)", href: "#", tone: "accent" },
+    { id: "instagram", label: "Instagram", href: "#", tone: "accent" },
+    { id: "telegram", label: "Telegram", href: "#", tone: "pine" },
+    { id: "discord", label: "Discord", href: "#", tone: "ink" },
+    { id: "whatsapp", label: "WhatsApp", href: "#", tone: "pine" },
+    { id: "youtube", label: "YouTube", href: "#", tone: "accent" },
+    { id: "email", label: "Email", href: "mailto:itzwright1@gmail.com", tone: "ink" },
   ],
 };
 
 export const heroStats = [
   { value: "15", label: "Projects completed" },
-  { value: "2", label: "Years experience" },
+  { value: "3", label: "Years experience" },
   { value: "20", label: "Happy clients" },
 ];
 
