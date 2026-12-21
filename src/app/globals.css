@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #fbfaf8;
+  --card: #ffffff;
+  --ink: #191613;
+  --muted: #6e675d;
+  --faint: #948c80;
+  --line: #e7e3db;
+  --accent: #f04d1d;
+  --accent-deep: #c93a10;
+  --accent-tint: #ffe9df;
+  --pine: #295239;
+  --pine-tint: #e3ede5;
+  --sun: #ffb02e;
+}
+
+@theme inline {
+  --color-page: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-tint: var(--accent-tint);
+  --color-pine: var(--pine);
+  --color-pine-tint: var(--pine-tint);
+  --color-sun: var(--sun);
+
+  --font-display: var(--font-young), "Georgia", serif;
+  --font-sans: var(--font-gabarito), system-ui, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+  :focus,
+  :focus-visible {
+    outline: none;
+  }
+}
+
+/* ---------- Client marquee ---------- */
+.marquee-rows {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-slide var(--dur, 44s) linear infinite;
+  will-change: transform;
+}
+
+.marquee-row.rev .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee-rows:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Hero postcards ---------- */
+@keyframes postcard-bob {
+  from {
+    translate: 0 -4px;
+  }
+  to {
+    translate: 0 6px;
+  }
+}
+
+.postcard-bob {
+  animation: postcard-bob 5.5s ease-in-out infinite alternate;
+}
+
+/* ---------- Arrow pill sheen ---------- */
+@keyframes pill-sheen {
+  from {
+    background-position: 130% 0;
+  }
+  to {
+    background-position: -30% 0;
+  }
+}
+
+/* ---------- Currently board pills ---------- */
+@keyframes dot-pulse {
+  0%,
+  100% {
+    transform: scale(0.6);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes bar-rise {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes check-pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.check-pop {
+  animation: check-pop 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise-in {
+  animation: rise-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .marquee-rows {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .marquee-track {
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .marquee-dup {
+    display: none;
+  }
+}
