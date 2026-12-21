@@ -1,6 +1,6 @@
 # Ndubuisi Righteous — Frontend Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-live-f04d1d)](https://ndubuisirighteous.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-live-f04d1d)](https://www.iamwright.cv)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
 

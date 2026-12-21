@@ -4,4 +4,4 @@
  * sitemap, robots, and Open Graph tags all follow it.
  */
 export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://ndubuisirighteous.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.iamwright.cv";
