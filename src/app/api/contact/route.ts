@@ -39,21 +39,26 @@ export async function POST(req: Request) {
       );
     }
 
-    const res = await fetch(`https://formsubmit.co/ajax/${profile.email}`, {
+    // NOTE: the classic (non-ajax) FormSubmit endpoint is used because the
+    // /ajax/ variant stalls on some networks. It returns an HTML page;
+    // any 2xx/3xx means the submission was accepted.
+    const form = new URLSearchParams({
+      name,
+      email,
+      message,
+      _subject: `Portfolio inquiry — ${subject || "New message"} (from ${name})`,
+      _template: "table",
+      _captcha: "false",
+    });
+
+    const res = await fetch(`https://formsubmit.co/${profile.email}`, {
       method: "POST",
       headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
+        "Content-Type": "application/x-www-form-urlencoded",
         "User-Agent": "portfolio-contact-form",
       },
-      body: JSON.stringify({
-        name,
-        email,
-        message,
-        _subject: `Portfolio inquiry — ${subject || "New message"} (from ${name})`,
-        _template: "table",
-        _captcha: "false",
-      }),
+      body: form.toString(),
+      signal: AbortSignal.timeout(12000),
     });
 
     if (!res.ok) {
