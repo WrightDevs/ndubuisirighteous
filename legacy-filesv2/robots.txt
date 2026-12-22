@@ -1,8 +1,0 @@
-# robots.txt for https://ndubuisirighteous.vercel.app/
-
-User-agent: *
-Disallow: /private/       # Block access to the "private" directory
-Disallow: /temp/          # Block access to the "temp" directory
-Allow: /                  # Allow all other pages
-
-Sitemap: https://ndubuisirighteous.vercel.app/sitemap.xml
