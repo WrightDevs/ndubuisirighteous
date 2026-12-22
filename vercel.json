@@ -1,9 +1,23 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "ndubuisirighteous.vercel.app" }],
+      "destination": "https://www.iamwright.cv/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "ndubuisirighteous.vercel.app" }],
       "destination": "https://www.iamwright.cv/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        { "type": "host", "value": "ndubuisirighteous-wri-ghts-projects.vercel.app" }
+      ],
+      "destination": "https://www.iamwright.cv/",
       "permanent": true
     },
     {
