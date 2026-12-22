@@ -37,7 +37,7 @@ function CaseFan() {
         return (
           <div
             key={sheet.title}
-            className={`absolute -bottom-[64px] left-1/2 h-[168px] w-[124px] rounded-[14px] border border-line bg-white p-2.5 shadow-[0_16px_36px_-20px_rgba(25,22,19,0.3)] transition-transform duration-500 ease-[cubic-bezier(0.2,0.8,0.2,1)] ${spread} ${
+            className={`absolute -bottom-[64px] left-1/2 h-[168px] w-[124px] rounded-[14px] border border-line bg-white p-2.5 shadow-[0_16px_36px_-20px_rgba(0,0,0,0.45)] transition-transform duration-500 ease-[cubic-bezier(0.2,0.8,0.2,1)] ${spread} ${
               i === 1 ? "z-[2]" : ""
             }`}
           >
@@ -81,7 +81,7 @@ export function Bento() {
 
         <div className="grid grid-cols-1 gap-3.5 md:grid-cols-[5fr_7fr]">
           {/* Skills */}
-          <article className="flex min-h-[320px] flex-col rounded-[24px] bg-[#f4f2ee] p-6 sm:p-7">
+          <article className="flex min-h-[320px] flex-col rounded-[24px] bg-surface-2 p-6 sm:p-7">
             <h3 className="m-0 mb-1 text-[19px] font-semibold tracking-[-0.02em] text-ink">
               Skills &amp; technologies
             </h3>
@@ -103,7 +103,7 @@ export function Bento() {
                     {items.map((c) => (
                       <li
                         key={c}
-                        className="cursor-default rounded-full border border-line bg-white px-3.5 py-2 text-[13px] font-medium text-ink transition-[transform,border-color] duration-200 hover:-translate-y-0.5 hover:border-accent/60"
+                        className="cursor-default rounded-full border border-line bg-card px-3.5 py-2 text-[13px] font-medium text-ink transition-[transform,border-color] duration-200 hover:-translate-y-0.5 hover:border-accent/60"
                       >
                         {c}
                       </li>
@@ -115,13 +115,13 @@ export function Bento() {
           </article>
 
           {/* Featured project fan */}
-          <article className="group/card relative flex min-h-[340px] flex-col overflow-hidden rounded-[24px] bg-ink p-6 text-page sm:p-7">
+          <article className="group/card relative flex min-h-[340px] flex-col overflow-hidden rounded-[24px] bg-inverse p-6 text-oninverse sm:p-7">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <h3 className="m-0 mb-1 text-[19px] font-semibold tracking-[-0.02em]">
                   Featured — Sabi
                 </h3>
-                <p className="m-0 max-w-[38ch] text-[14.5px] text-page/75">
+                <p className="m-0 max-w-[38ch] text-[14.5px] text-oninverse/75">
                   AI-powered, voice-first bookkeeping for Nigerian traders — speak a sale, watch it become a ledger entry. Tap the cards to fan out the flow.
                 </p>
               </div>
@@ -133,7 +133,7 @@ export function Bento() {
           </article>
 
           {/* Metrics */}
-          <article className="flex min-h-[240px] flex-col justify-between rounded-[24px] bg-[#f4f2ee] p-6 sm:p-7">
+          <article className="flex min-h-[240px] flex-col justify-between rounded-[24px] bg-surface-2 p-6 sm:p-7">
             <h3 className="m-0 text-[19px] font-semibold tracking-[-0.02em] text-ink">By the numbers</h3>
             <dl className="m-0 grid grid-cols-3 gap-4">
               {metrics.map((m) => (
@@ -149,7 +149,7 @@ export function Bento() {
           </article>
 
           {/* Process */}
-          <article className="flex min-h-[240px] flex-col rounded-[24px] bg-[#f4f2ee] p-6 sm:p-7">
+          <article className="flex min-h-[240px] flex-col rounded-[24px] bg-surface-2 p-6 sm:p-7">
             <h3 className="m-0 mb-4 text-[19px] font-semibold tracking-[-0.02em] text-ink">How I work</h3>
             <ol className="m-0 grid list-none grid-cols-1 gap-4 p-0 sm:grid-cols-3">
               {processSteps.map((p) => (

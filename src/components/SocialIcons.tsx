@@ -9,10 +9,10 @@ import { profile } from "@/lib/content";
 type Tone = "ink" | "accent" | "pine" | "sun";
 
 const TONES: Record<Tone, { color: string; on: string }> = {
-  ink: { color: "#191613", on: "#fbfaf8" },
-  accent: { color: "#f04d1d", on: "#fff7f2" },
-  pine: { color: "#295239", on: "#f2f7f3" },
-  sun: { color: "#e89a1f", on: "#241a08" },
+  ink: { color: "var(--ink)", on: "var(--paper)" },
+  accent: { color: "var(--accent)", on: "#fff7f2" },
+  pine: { color: "var(--pine)", on: "var(--paper)" },
+  sun: { color: "var(--sun)", on: "#241a08" },
 };
 
 /** 24x24 abstract glyphs — stroke uses currentColor */

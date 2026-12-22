@@ -40,7 +40,7 @@ export function Projects() {
                   {p.tags.map((t) => (
                     <li
                       key={t}
-                      className="rounded-full bg-[#f0ede7] px-2.5 py-1 text-[11px] font-semibold text-muted"
+                      className="rounded-full bg-chip px-2.5 py-1 text-[11px] font-semibold text-muted"
                     >
                       {t}
                     </li>

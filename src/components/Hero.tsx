@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { PillButton } from "@/components/PillButton";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { profile, heroStats, postcards } from "@/lib/content";
 
 function PostcardArt({ kind }: { kind: "rings" | "waves" | "grid" }) {
@@ -33,7 +34,7 @@ function PostcardArt({ kind }: { kind: "rings" | "waves" | "grid" }) {
             key={y}
             d={`M-10 ${y}q25-${14 + i * 3} 50 0t50 0t50 0t50 0`}
             fill="none"
-            stroke={i % 2 ? "var(--pine)" : "#4c7a5c"}
+            stroke={i % 2 ? "var(--pine)" : "var(--pine)"}
             strokeWidth="3"
             strokeLinecap="round"
             opacity={0.55 + i * 0.12}
@@ -44,12 +45,12 @@ function PostcardArt({ kind }: { kind: "rings" | "waves" | "grid" }) {
   }
   return (
     <svg viewBox="0 0 200 130" className="h-full w-full" aria-hidden="true">
-      <rect width="200" height="130" fill="#efe9dd" />
+      <rect width="200" height="130" fill="var(--surface-2)" />
       {Array.from({ length: 9 }).map((_, i) => (
-        <line key={`v${i}`} x1={20 + i * 20} y1="0" x2={20 + i * 20} y2="130" stroke="#191613" strokeWidth="1" opacity="0.25" />
+        <line key={`v${i}`} x1={20 + i * 20} y1="0" x2={20 + i * 20} y2="130" stroke="var(--ink)" strokeWidth="1" opacity="0.25" />
       ))}
       {Array.from({ length: 6 }).map((_, i) => (
-        <line key={`h${i}`} x1="0" y1={14 + i * 22} x2="200" y2={14 + i * 22} stroke="#191613" strokeWidth="1" opacity="0.25" />
+        <line key={`h${i}`} x1="0" y1={14 + i * 22} x2="200" y2={14 + i * 22} stroke="var(--ink)" strokeWidth="1" opacity="0.25" />
       ))}
       <circle cx="120" cy="58" r="26" fill="var(--accent)" />
       <path d="M120 32v52M94 58h52" stroke="#fbfaf8" strokeWidth="3" />
@@ -101,6 +102,7 @@ export function Hero() {
           <a href="#contact" className="hidden text-muted no-underline transition-colors hover:text-ink lg:inline">
             Contact
           </a>
+          <ThemeToggle />
           <PillButton href={`mailto:${profile.email}`} size="md" arrow>
             Say hello
           </PillButton>

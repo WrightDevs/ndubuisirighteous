@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --paper: #fbfaf8;
   --card: #ffffff;
   --ink: #191613;
@@ -13,6 +14,31 @@
   --pine: #295239;
   --pine-tint: #e3ede5;
   --sun: #ffb02e;
+  --surface-2: #f4f2ee;
+  --surface-inverse: #191613;
+  --on-inverse: #fbfaf8;
+  --chip: #f0ede7;
+}
+
+/* Warm dark theme — same brand, low light */
+.dark {
+  color-scheme: dark;
+  --paper: #16130e;
+  --card: #1e1a14;
+  --ink: #f1ece1;
+  --muted: #b3a894;
+  --faint: #8b8171;
+  --line: #322c22;
+  --accent: #ff6a3d;
+  --accent-deep: #ff8a5f;
+  --accent-tint: #382014;
+  --pine: #8cc2a2;
+  --pine-tint: #1c2a20;
+  --sun: #f0b45c;
+  --surface-2: #242019;
+  --surface-inverse: #2a241c;
+  --on-inverse: #f1ece1;
+  --chip: #2a241c;
 }
 
 @theme inline {
@@ -28,6 +54,10 @@
   --color-pine: var(--pine);
   --color-pine-tint: var(--pine-tint);
   --color-sun: var(--sun);
+  --color-surface-2: var(--surface-2);
+  --color-inverse: var(--surface-inverse);
+  --color-oninverse: var(--on-inverse);
+  --color-chip: var(--chip);
 
   --font-display: var(--font-young), "Georgia", serif;
   --font-sans: var(--font-gabarito), system-ui, sans-serif;
@@ -42,6 +72,11 @@
     background: var(--paper);
     color: var(--ink);
     font-family: var(--font-sans), system-ui, sans-serif;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+  ::selection {
+    background: var(--accent);
+    color: #fff7f2;
   }
   :focus,
   :focus-visible {

@@ -77,12 +77,21 @@ export const metadata: Metadata = {
     firstName: "Ndubuisi",
     lastName: "Righteous",
     gender: "male",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Ndubuisi Righteous — Frontend Developer",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
     creator: "@_wri_ght",
+    images: ["/og-image.png"],
   },
   other: {
     // help AI crawlers and old browsers attribute the work
@@ -131,6 +140,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${youngSerif.variable} ${gabarito.variable} ${caveat.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-page text-ink">
+        {/* apply saved/system theme before first paint */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem("theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.classList.add("dark")}}catch(e){}`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}

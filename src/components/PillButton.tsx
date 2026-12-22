@@ -45,9 +45,9 @@ const SHAPE_MASK = {
 type Variant = "primary" | "accent" | "secondary";
 
 const VARIANT_BG: Record<Variant, string> = {
-  primary: "bg-ink text-page",
+  primary: "bg-inverse text-oninverse",
   accent: "bg-accent text-white",
-  secondary: "bg-[#eeeae2] text-ink",
+  secondary: "bg-surface-2 text-ink",
 };
 
 type Props = {

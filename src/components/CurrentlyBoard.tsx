@@ -7,7 +7,7 @@ function PillIcon({ anim }: { anim: "bars" | "ring" | "dots" | "wave" }) {
   if (anim === "ring") {
     return (
       <span
-        className="block h-6 w-6 rounded-full border-[2.5px] border-page/25 border-t-sun"
+        className="block h-6 w-6 rounded-full border-[2.5px] border-oninverse/25 border-t-sun"
         style={{ animation: "ring-spin 0.9s linear infinite" }}
       />
     );
@@ -87,7 +87,7 @@ export function CurrentlyBoard() {
                   aria-pressed={isDone}
                   onClick={() => toggle(item.id)}
                   className={`flex h-[68px] w-full cursor-pointer items-center gap-4 rounded-full border-0 px-5 text-left transition-[background-color,transform] duration-200 active:scale-[0.98] ${
-                    isDone ? "bg-pine-tint" : "bg-ink hover:bg-[#26211b]"
+                    isDone ? "bg-pine-tint" : "bg-inverse hover:opacity-90"
                   }`}
                 >
                   <span className="grid h-11 w-11 flex-none place-items-center">
@@ -95,7 +95,7 @@ export function CurrentlyBoard() {
                   </span>
                   <span
                     className={`min-w-0 flex-1 truncate text-[15px] font-semibold ${
-                      isDone ? "text-pine" : "text-page"
+                      isDone ? "text-pine" : "text-oninverse"
                     }`}
                   >
                     {isDone ? item.done : item.label}
@@ -105,7 +105,7 @@ export function CurrentlyBoard() {
                       {[0, 1, 2].map((i) => (
                         <span
                           key={i}
-                          className="block h-1 w-1 rounded-full bg-page/50"
+                          className="block h-1 w-1 rounded-full bg-oninverse/50"
                           style={{ animation: `dot-pulse 1.4s ease-in-out ${i * 0.2}s infinite` }}
                         />
                       ))}
