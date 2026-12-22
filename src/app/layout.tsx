@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     card: "summary",
     title,
     description,
-    // set `creator` to your real X handle once you send the social links
+    creator: "@_wri_ght",
   },
   other: {
     // help AI crawlers and old browsers attribute the work

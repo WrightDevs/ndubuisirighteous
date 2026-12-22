@@ -29,13 +29,10 @@ export const profile = {
    */
   socials: [
     { id: "github", label: "GitHub", href: "https://github.com/WrightDevs", tone: "ink" },
-    { id: "linkedin", label: "LinkedIn", href: "#", tone: "pine" },
-    { id: "x", label: "X (Twitter)", href: "#", tone: "accent" },
-    { id: "instagram", label: "Instagram", href: "#", tone: "accent" },
-    { id: "telegram", label: "Telegram", href: "#", tone: "pine" },
-    { id: "discord", label: "Discord", href: "#", tone: "ink" },
-    { id: "whatsapp", label: "WhatsApp", href: "#", tone: "pine" },
-    { id: "youtube", label: "YouTube", href: "#", tone: "accent" },
+    { id: "linkedin", label: "LinkedIn", href: "https://ng.linkedin.com/in/ndubuisi-righteous-1033a4369", tone: "pine" },
+    { id: "x", label: "X (Twitter)", href: "https://x.com/_wri_ght", tone: "accent" },
+    { id: "discord", label: "Discord", href: "https://discord.com/users/1295475057807720512", tone: "ink" },
+    { id: "whatsapp", label: "WhatsApp", href: "https://wa.link/luae7o", tone: "pine" },
     { id: "email", label: "Email", href: "mailto:itzwright1@gmail.com", tone: "ink" },
   ],
 };
