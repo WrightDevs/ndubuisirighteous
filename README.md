@@ -1,10 +1,10 @@
-# Ndubuisi Righteous — Frontend Developer
+# Ndubuisi Righteous — Full-Stack Developer & Cybersecurity Student
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-live-f04d1d)](https://www.iamwright.cv)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
 
-Hi, I'm **Ndubuisi Righteous** 👋 — a frontend developer from **Owerri, Nigeria**, crafting beautiful, responsive web experiences with modern technologies. Passionate about clean code, user experience, and bringing ideas to life.
+Hi, I'm **Ndubuisi Righteous** 👋 — a full-stack developer from **Owerri, Nigeria** and B.Tech Cybersecurity student at **FUTO**. I build web and mobile products end to end with React, Node.js, TypeScript, Python and Supabase. Founder of **WaveX**, creator of **CRT Spotter**. Open to internships, freelance and full-time roles.
 
 ## 🛠 Skills & Technologies
 
@@ -18,6 +18,7 @@ Hi, I'm **Ndubuisi Righteous** 👋 — a frontend developer from **Owerri, Nige
 ## 🚀 Featured Projects
 
 - **[Sabi](https://sabi-livid.vercel.app)** — AI-powered, voice-first bookkeeping for Nigerian traders and small businesses. Voice or text in → structured transactions out. React, TypeScript, Next.js, Gemini AI, Supabase, React Native/Expo.
+- **CRT Spotter** — Telegram bot that detects Weekly/Daily Candle Range Theory setups across forex pairs and metals and sends plain-English alerts with chart images. Python, Telegram, market-data APIs.
 - **[SwiftSend AI](https://swiftsend-ai-pitch.vercel.app)** — a Solana remittance agent (Hack4FUTO): natural language → on-chain transfers via Jupiter swaps.
 - **[Kingdom Steward](https://kistew.vercel.app)** — giving & pledge-tracking PWA with role hierarchy, Paystack subaccounts, Espees API splits, Supabase RLS, and NDPA-aligned privacy.
 - **[BLAC](https://blacagency.org)** — streetwear store & models agency: Supabase catalog, Flutterwave checkout, Resend emails, admin CMS, SEO & security audits.

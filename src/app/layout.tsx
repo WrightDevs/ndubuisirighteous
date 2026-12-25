@@ -22,9 +22,9 @@ const caveat = Caveat({
   variable: "--font-caveat",
 });
 
-const title = "Ndubuisi Righteous — Frontend Developer | React, TypeScript & Web Experiences";
+const title = "Ndubuisi Righteous — Full-Stack Developer & Cybersecurity Student";
 const description =
-  "Ndubuisi Righteous is a frontend developer from Owerri, Nigeria, crafting beautiful, responsive web experiences with HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, MongoDB and Supabase. Explore his projects, skills, and contact details.";
+  "Ndubuisi Righteous is a full-stack developer in Owerri, Nigeria, building web and mobile products with React, Node.js, TypeScript, Python and Supabase. Cybersecurity student at FUTO, founder of WaveX and creator of CRT Spotter. Open to internships and freelance work.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -36,10 +36,13 @@ export const metadata: Metadata = {
   keywords: [
     "Ndubuisi Righteous",
     "Ndubuisi Righteous portfolio",
-    "Ndubuisi Righteous frontend developer",
+    "Ndubuisi Righteous full-stack developer",
     "WrightDevs",
-    "frontend developer Nigeria",
-    "frontend developer Owerri",
+    "full-stack developer Nigeria",
+    "full-stack developer Owerri",
+    "cybersecurity student FUTO",
+    "CRT Spotter",
+    "WaveX founder",
     "React developer portfolio",
     "TypeScript developer",
     "JavaScript developer",
@@ -82,7 +85,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Ndubuisi Righteous — Frontend Developer",
+        alt: "Ndubuisi Righteous — Full-Stack Developer",
       },
     ],
   },
@@ -118,7 +121,7 @@ const personJsonLd = {
   email: `mailto:${profile.email}`,
   telephone: profile.phone,
   sameAs: profile.socials
-    .filter((s) => s.href.startsWith("http"))
+    .filter((s) => ["github", "linkedin", "x"].includes(s.id))
     .map((s) => s.href),
   address: {
     "@type": "PostalAddress",
@@ -141,10 +144,17 @@ const personJsonLd = {
     "Flutterwave",
     "Progressive Web Apps",
     "Cloudflare",
+    "Full-Stack Development",
+    "Cybersecurity",
+    "Candle Range Theory",
   ],
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "Federal University of Technology Owerri",
+  },
   worksFor: {
     "@type": "Organization",
-    name: "Freelance",
+    name: "WaveX",
   },
   knowsLanguage: ["English"],
 };

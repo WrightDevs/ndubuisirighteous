@@ -124,11 +124,11 @@ export function Hero() {
           </span>
 
           <h1 className="m-0 font-display text-[clamp(42px,5.4vw,74px)] leading-[1] font-normal tracking-[-0.02em] text-ink [text-wrap:balance]">
-            I&apos;m {profile.firstName}. I craft beautiful,{" "}
+            I&apos;m {profile.firstName}. I build beautiful,{" "}
             <em className="font-hand not-italic text-[1.22em] leading-[0.6] text-accent">
               {profile.handAccent}
             </em>{" "}
-            web experiences.
+            web products.
           </h1>
 
           <p className="mt-6 max-w-[52ch] text-[16px] leading-[1.65] text-muted sm:text-[17px]">

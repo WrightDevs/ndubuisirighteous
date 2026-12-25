@@ -9,17 +9,17 @@ export const copyrightYear = 2026;
 export const profile = {
   name: "Ndubuisi Righteous",
   firstName: "Ndubuisi",
-  role: "Frontend Developer",
-  handAccent: "responsive",
-  bio: "I craft beautiful, responsive web experiences with modern technologies. Passionate about clean code, user experience, and bringing ideas to life.",
+  role: "Full-Stack Developer",
+  handAccent: "full-stack",
+  bio: "I build full-stack web and mobile products with React, Node.js, TypeScript, Python and Supabase — and study cybersecurity at FUTO, so I build with security in mind from the start.",
   about:
-    "I'm a passionate frontend developer with a keen eye for design and a love for creating seamless user experiences. With expertise in modern web technologies, I transform ideas into beautiful, functional websites.",
+    "I'm a full-stack developer based in Owerri, Nigeria, and a B.Tech Cybersecurity student at the Federal University of Technology Owerri (FUTO). I build products end to end — interfaces, APIs, databases, payments and bots — with React, Node.js, TypeScript, Python, Supabase and Firebase.",
   aboutExtra:
-    "When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.",
+    "Founder of WaveX and creator of CRT Spotter, a Telegram bot that detects Weekly and Daily Candle Range Theory setups and sends plain-English alerts with chart images. When I'm not coding, you can find me exploring new technologies or sharing knowledge with the developer community.",
   location: "Owerri, Nigeria",
   email: "itzwright1@gmail.com",
   phone: "+234 708 946 4098",
-  availability: "Open to freelance & full-time roles",
+  availability: "Open to internships, freelance & full-time roles",
   /**
    * Social profiles — drop the real URLs in `href` when you have them.
    * `tone` picks the icon's color from the site palette:
@@ -134,6 +134,11 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "CRT Spotter",
+    desc: "A Telegram bot that detects Weekly and Daily Candle Range Theory setups across forex pairs and metals, then sends plain-English alerts with chart images. Detection and alerts only — I do all analysis and entries myself.",
+    tags: ["Python", "Telegram Bot", "Market Data APIs", "SQLite"],
+  },
+  {
     title: "SwiftSend AI",
     desc: "A Solana remittance agent built for Hack4FUTO — natural-language instructions become on-chain transfers via Jupiter swaps.",
     tags: ["Solana", "Jupiter", "AI Agent"],
@@ -183,8 +188,8 @@ export const projects: Project[] = [
 export const currently = [
   {
     id: "react",
-    label: "Deepening my React skills",
-    done: "React levelled up",
+    label: "Building CRT Spotter alerts",
+    done: "CRT Spotter live",
     anim: "bars" as const,
   },
   {
